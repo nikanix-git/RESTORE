@@ -1,0 +1,193 @@
+/* ===== Expenses Styles ===== */
+
+.expense-input-card {
+  padding: var(--space-lg);
+}
+
+.expense-input-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.expense-input-wrapper {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.expense-main-input {
+  flex: 1;
+  font-size: var(--text-lg) !important;
+  padding: 14px 18px !important;
+  border-radius: var(--radius-lg) !important;
+  background: var(--bg-base) !important;
+  border: 2px solid var(--border) !important;
+  transition: all var(--transition-fast);
+}
+
+.expense-main-input:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 4px var(--accent-glow), var(--shadow-glow) !important;
+}
+
+.expense-add-btn {
+  padding: 14px 24px !important;
+  border-radius: var(--radius-lg) !important;
+  font-size: var(--text-base) !important;
+  gap: var(--space-sm);
+}
+
+.expense-add-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.expense-options {
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.expense-options select {
+  min-width: 140px;
+}
+
+.type-toggle {
+  display: flex;
+  background: var(--bg-input);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.type-btn {
+  padding: 8px 16px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: all var(--transition-fast);
+  border-right: 1px solid var(--border);
+}
+
+.type-btn:last-child { border-right: none; }
+
+.type-btn.active {
+  background: var(--accent);
+  color: var(--text-inverse);
+}
+
+.type-btn:hover:not(.active) {
+  color: var(--text-primary);
+  background: var(--bg-card-hover);
+}
+
+/* Day groups */
+.expense-day-group {
+  margin-bottom: var(--space-lg);
+}
+
+.expense-day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  margin-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--border);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.expense-day-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px var(--space-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.expense-item:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+}
+
+.expense-item-left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.expense-item-desc {
+  font-weight: 500;
+  font-size: var(--text-sm);
+}
+
+.expense-item-meta {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expense-item-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.expense-item-amount {
+  font-weight: 700;
+  font-size: var(--text-base);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.expense-item-actions {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.expense-item:hover .expense-item-actions {
+  opacity: 1;
+}
+
+.expense-item-actions .btn-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.expense-item-actions .btn-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.expense-item-actions .btn-icon:hover {
+  color: var(--danger);
+  background: var(--danger-bg);
+}
+
+@media (max-width: 768px) {
+  .expense-input-wrapper {
+    flex-direction: column;
+  }
+  .expense-add-btn {
+    width: 100%;
+  }
+  .expense-item-actions {
+    opacity: 1;
+  }
+}
